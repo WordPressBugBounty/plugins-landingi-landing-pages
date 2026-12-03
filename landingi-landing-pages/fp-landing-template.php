@@ -5,7 +5,7 @@
  */
 use Landingi\Wordpress\Plugin\LandingiPlugin\LandingiWordpressPlugin;
 
-require_once __DIR__ . '/vendor/autoload.php';
+require_once __DIR__ . '/vendor-prefixed/autoload.php';
 
 $landingSlug = $post->post_content;
 $landingPost = get_posts([

@@ -2,11 +2,11 @@
 namespace Landingi\Wordpress\Plugin\Framework\Util;
 
 use Landingi\Wordpress\Plugin\Framework\Kernel\ConfigCollection;
-use Twig\Environment;
-use Twig\Error\LoaderError;
-use Twig\Error\RuntimeError;
-use Twig\Error\SyntaxError;
-use Twig\Loader\FilesystemLoader;
+use Landingi\Wordpress\Vendor\Twig\Environment;
+use Landingi\Wordpress\Vendor\Twig\Error\LoaderError;
+use Landingi\Wordpress\Vendor\Twig\Error\RuntimeError;
+use Landingi\Wordpress\Vendor\Twig\Error\SyntaxError;
+use Landingi\Wordpress\Vendor\Twig\Loader\FilesystemLoader;
 
 class TwigService
 {

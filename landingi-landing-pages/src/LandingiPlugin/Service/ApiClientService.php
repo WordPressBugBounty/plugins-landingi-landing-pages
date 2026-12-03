@@ -1,12 +1,12 @@
 <?php
 namespace Landingi\Wordpress\Plugin\LandingiPlugin\Service;
 
-use GuzzleHttp\Client;
-use GuzzleHttp\Exception\ClientException;
-use GuzzleHttp\Exception\ServerException;
+use Landingi\Wordpress\Vendor\GuzzleHttp\Client;
+use Landingi\Wordpress\Vendor\GuzzleHttp\Exception\ClientException;
+use Landingi\Wordpress\Vendor\GuzzleHttp\Exception\ServerException;
 use Landingi\Wordpress\Plugin\LandingiPlugin\Service\ApiClient\InvalidTokenException;
 use Landingi\Wordpress\Plugin\LandingiPlugin\Service\ApiClient\LandingiApiErrorException;
-use Psr\Http\Message\ResponseInterface;
+use Landingi\Wordpress\Vendor\Psr\Http\Message\ResponseInterface;
 
 class ApiClientService
 {

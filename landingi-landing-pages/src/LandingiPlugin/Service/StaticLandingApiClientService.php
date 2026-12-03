@@ -1,10 +1,10 @@
 <?php
 namespace Landingi\Wordpress\Plugin\LandingiPlugin\Service;
 
-use GuzzleHttp\Client;
-use GuzzleHttp\Exception\RequestException;
+use Landingi\Wordpress\Vendor\GuzzleHttp\Client;
+use Landingi\Wordpress\Vendor\GuzzleHttp\Exception\RequestException;
 use Landingi\Wordpress\Plugin\LandingiPlugin\Model\Landing;
-use Psr\Http\Message\ResponseInterface;
+use Landingi\Wordpress\Vendor\Psr\Http\Message\ResponseInterface;
 
 class StaticLandingApiClientService
 {
